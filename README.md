@@ -3,7 +3,6 @@
 ##1. Problema
 |Pregunta|Respuesta|
 |---|---|
-
 |¿Qué organización es y a qué se dedica?| **J²E SPORT INTELLIGENCE** <br> Centro Deportivo Especializado. <br> CCTV para la medición de métricas de comportamiento deportivo|
 |¿Qué decisión o qué problema quiere resolver con los datos?| Poder tener un registro del comportamineto de los desportistas en un centro de entrenamiento|
 |¿Qué pasaba antes, sin Big Data?|Se hacia el trbajo a ojo humano o se grababa y se veia pero sin todas las metricas y lo metadatos|

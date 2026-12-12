@@ -20,21 +20,21 @@
 | ¿Qué capas del ecosistema intervienen: fuentes, ingesta, almacenamiento, procesamiento, análisis? | Todas las capas del ecosistema Bigdata. <br><br> **Fuentes:** captura de imágenes, vídeos y generación de metadatos mediante visión artificial. <br><br> **Ingesta:** recepción de datos en tiempo real. <br><br> **Almacenamiento:** conservación de vídeos y metadatos históricos. <br><br> **Procesamiento:** limpieza, transformación y agregación de datos. <br><br> **Análisis:** identificación de patrones de comportamiento deportivo y comercial. <br><br> **Visualización:** representación de resultados mediante cuadros de mando. |
 | ¿Qué herramientas o plataformas usa, si se sabe? Si no se sabe, ¿cuáles serían razonables? | Existen soluciones comerciales como Avigilon, o nos podemos adaptar según proyecto marcas y licencias. Para J²E Sport Intelligence se propone un ecosistema tecnológico compuesto por: <br><br> **YOLO11:** modelo de visión artificial disponible en Hugging Face para la detección y seguimiento de deportistas. <br><br> **Apache Kafka:** ingesta de metadatos en tiempo real. <br><br> **Apache Hadoop HDFS:** almacenamiento distribuido de vídeos y datos históricos. <br><br> **MongoDB:** almacenamiento de metadatos semiestructurados. <br><br> **Apache Spark:** procesamiento distribuido de datos. <br><br> **Apache Hive:** consultas SQL sobre datos históricos almacenados en HDFS. <br><br> **Microsoft Power BI:** visualización de indicadores deportivos, empresariales y de marketing digital. |
 
-##4. Análisis
+## 4. Análisis
 >¿Qué tipo de análisis es: descriptivo, diagnóstico, predictivo o prescriptivo? Puede ser más de uno.
 -A INVESTIGAR
 
 >¿En qué peldaño de la escalera dato, información, conocimiento y decisión se crea el valor?
 -Decisión
 
-##5. Valor
+## 5. Valor
 >¿Qué gana la organización? ¿Y las personas: clientes, pacientes, ciudadanos?
 -Poder conocer mejor a sus deportistas en general. Y los usuarios para poder mejorar su rendimiento
 
 >¿Cómo se mide ese valor? Si hay cifras públicas, con su fuente.
 -A INVESTIGAR
 
-##7. Riesgos
+## 6. Riesgos
 >¿Hay datos personales? ¿Alguno de categoría especial?
 -Si, imagenes de personas que son de categroría especial
 

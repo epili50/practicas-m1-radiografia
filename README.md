@@ -14,7 +14,7 @@
 |¿De qué familia es cada uno: estructurado, semiestructurado o no estructurado?| **No estructurados:** grabaciones de vídeo e imágenes obtenidas mediante cámaras CCTV. <br><br> **Semiestructurados:** metadatos generados mediante algoritmos de visión artificial como YOLO, exportados en formato JSON. <br><br> **Estructurados:** datos procesados y normalizados, almacenados en bases de datos relacionales o archivos CSV para su posterior análisis estadístico.|
 |¿Cuáles de las 5 V pesan más en este caso, y por qué? Si encontráis cifras de volumen o de velocidad, incluidlas con su fuente. Si no las hay, haced una estimación como las de clase, explicando de dónde sale cada número.| Valor, Volumen... **fuente**: https://huggingface.co/datasets/MCG-NJU/SportsMOT|
 
-##3. Tecnología
+## 3. Tecnología
 | Pregunta | Respuesta |
 |---|---|
 | ¿Qué capas del ecosistema intervienen: fuentes, ingesta, almacenamiento, procesamiento, análisis? | Todas las capas del ecosistema Bigdata. <br><br> **Fuentes:** captura de imágenes, vídeos y generación de metadatos mediante visión artificial. <br><br> **Ingesta:** recepción de datos en tiempo real. <br><br> **Almacenamiento:** conservación de vídeos y metadatos históricos. <br><br> **Procesamiento:** limpieza, transformación y agregación de datos. <br><br> **Análisis:** identificación de patrones de comportamiento deportivo y comercial. <br><br> **Visualización:** representación de resultados mediante cuadros de mando. |

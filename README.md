@@ -42,7 +42,7 @@
 -Limitación de la finalidad, Integridad y confidencialidad y Responsabilidad proactiva
 
 >¿Puede haber sesgos? ¿A quién podrían perjudicar?
--A PENSAR
-
+- Sí, si el modelo se entrena con videos como SportsMOT (Retransmisiones profesionales) y falla en pistas reales debido a las luces, ángulos, edades, morfologías o deportes distintos, perjudicaria sobre todo a los atletas y al criterio del entrenador.  
 >¿Qué pasa si el sistema se equivoca?
 -A malas decisiones profesionales de los atletas y sus entrenadores
+-Puede pasar por alto una fátiga o sobrecarga o modificar la carga de un atleta sin justificación, provocando malas decisiones si no se contrasta con expertos. 
